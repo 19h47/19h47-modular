@@ -9,8 +9,10 @@
 ## Installation
 
 ```sh
-npm install @19h47/modular
+pnpm add @19h47/modular
 ```
+
+Also works with `npm` / `yarn` / `bun`.
 
 ## Why
 
